@@ -1,6 +1,6 @@
 Welcome to the 2015-01-WEB-GUINNESS wiki!
 
-| **Recover** | **Nickname** | ** direct number ** |
+| **Recover** | **Nickname** | **direct number** |
 | :---:| ---: | :---: |
 | 3-9 | giyatto | |
 | 4-10 | alpha | |
