@@ -2,7 +2,7 @@ Welcome to the 2015-01-WEB-GUINNESS wiki!
 
 | **Recover** | **Nickname** | **direct number** |
 | :---:| ---: | :---: |
-| 3-9 | giyatto | |
+| 3-9 | giyatto | 010-3180-3145 |
 | 4-10 | alpha | |
 | 4-10 | hwiba | |
 | 4-10 | mocca | 010-3323-5625 |
