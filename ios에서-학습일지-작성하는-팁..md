@@ -5,4 +5,4 @@
    2. **공유 문서** 등 적절한 폴더로 파일을 이동. 이때, 원본 파일을 fork 하는 것이 아니라 일종의 심볼릭 링크처럼 처리 됨. 즉 원본 파일의 url 경로는 변하지 않으며, 지정된 폴더에 있는 파일을 수정하는 것이 곧 원본 파일의 수정이 됨.
 2. ios 장치에 [google **스프레드시트**](https://itunes.apple.com/app/id842849113) 앱을 설치, **스프레드시트** 앱에서 문서의 편집이 가능해짐.
 3. 문서의 한글 편집이 가능하나 한글 조합에서 부드러운 처리가 되지 않으므로 타 문서 에디터에서 초안 작성 후 *copy&paste* 하는 편이 편리함.
-   1. 에디터로는 ios 기본 메모앱이나 [letterspace](https://itunes.apple.com/us/app/letterspace-swipe.-edit.-note./id879516377?ls=1&mt=8)등 적절히 가벼운 것으로.
+   1. 에디터로는 ios 기본 메모앱이나 [letterspace](https://itunes.apple.com/us/app/letterspace-swipe.-edit.-note./id879516377?ls=1&mt=8)등 적절히 가벼운 것으로 추천.
