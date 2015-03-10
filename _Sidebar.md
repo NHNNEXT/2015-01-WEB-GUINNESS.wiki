@@ -7,6 +7,7 @@
 
 ### 기획
 - 학습일지 웹 서비스
+- https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-10%EC%9D%BC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98
 
 ### 스터디
 - [스터디 회의](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015.03.09-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%9A%8C%EC%9D%98)
