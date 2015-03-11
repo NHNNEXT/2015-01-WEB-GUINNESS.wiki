@@ -1,3 +1,5 @@
+### [질문사항]()
+
 ### 회의록
 - [2015.03.06](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-6%EC%9D%BC-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-%EC%9A%94%EC%95%BD.)
 - [2015.03.09](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-9%EC%9D%BC-%EC%95%84%EC%B9%A8-%ED%9A%8C%EC%9D%98)
@@ -12,6 +14,3 @@
 ### 스터디
 - [스터디 회의](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015.03.09-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%9A%8C%EC%9D%98)
 
-### 질문사항
-- Doing
-- Done
