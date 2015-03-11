@@ -1,0 +1,1 @@
+request.setCharacterEncoding("utf-8") 로 해결할 수 있다.
