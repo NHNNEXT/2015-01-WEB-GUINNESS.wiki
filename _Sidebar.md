@@ -6,7 +6,7 @@
 
 ### 행동양식
 - [기초](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-9%EC%9D%BC-%EC%95%84%EC%B9%A8-%ED%9A%8C%EC%9D%98#%ED%96%89%EB%8F%99%EC%96%91%EC%8B%9D%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC)
-- image 자료는 가능한 가로가 긴 이미지로.
+- [image 자료는 가능한 가로가 긴 이미지로.]()
 
 ### 기획
 - **학습일지 웹 서비스**
