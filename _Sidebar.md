@@ -9,7 +9,6 @@
 
 ### 기획
 - 학습일지 웹 서비스
-- [기능 목록](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/%EA%B8%B0%EB%8A%A5)
 - [2015.03.10](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-10%EC%9D%BC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [2015.03.11](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015.03.11-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
