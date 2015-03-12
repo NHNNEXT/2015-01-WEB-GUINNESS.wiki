@@ -18,4 +18,4 @@
 - [스터디 회의](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015.03.09-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%9A%8C%EC%9D%98)
 
 ### 지식
-- [코드리뷰]
+- [코드리뷰](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EC%BD%94%EB%A9%98%ED%8A%B8)
