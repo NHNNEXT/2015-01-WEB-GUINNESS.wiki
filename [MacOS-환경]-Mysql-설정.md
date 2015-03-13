@@ -44,17 +44,17 @@ MySQL의 설치를 마치고 나면 기본적으로 /usr/local/mysql/my.cnf 가 
 복사된 파일을 vi로 열어보면 많은 내용이 쓰여있는데 문서의 가장 아래에 다음과 같이 추가한다.
 
 [mysqld]
-character-set-server=utf8 
-collation-server=utf8_general_ci 
+character-set-server=utf8   
+collation-server=utf8_general_ci   
  
-init_connect=SET collation_connection=utf8_general_ci 
-init_connect=SET NAMES utf8 
+init_connect=SET collation_connection=utf8_general_ci  
+init_connect=SET NAMES utf8   
  
-[client] 
-default-character-set=utf8 
+[client]  
+default-character-set=utf8  
  
-[mysql]  
-default-character-set=utf8 
+[mysql]   
+default-character-set=utf8  
  
  
 * MySQL이 동작중이면 MySQL을 재시동해야 설정이 적용된다.
