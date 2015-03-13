@@ -25,9 +25,9 @@ MySQL의 기본 인코딩은 Latin1 이다. (이유는 각자 찾아볼 것) 따
 
 my.cnf의 위치는 다양할 수 있는데 기본적으로 다음의 순서에 따라 찾게된다.
 
-1. /etc/my.cnf
-2. /usr/local/mysql/my.cnf
-3. ~/my.cnf
+1. /etc/my.cnf 
+2. /usr/local/mysql/my.cnf 
+3. ~/my.cnf 
 
 MySQL의 설치를 마치고 나면 기본적으로 /usr/local/mysql/my.cnf 가 생성되어 있다.
 하지만 왠일이지 이 설정파일에서 인코딩 설정을 집어넣으면 문제가 발생한다. (알수없는 이유 / 또는 오타 문제일수도...)
@@ -44,19 +44,19 @@ MySQL의 설치를 마치고 나면 기본적으로 /usr/local/mysql/my.cnf 가 
 복사된 파일을 vi로 열어보면 많은 내용이 쓰여있는데 문서의 가장 아래에 다음과 같이 추가한다.
 
 [mysqld]
-character-set-server=utf8
-collation-server=utf8_general_ci
-
-init_connect=SET collation_connection=utf8_general_ci
-init_connect=SET NAMES utf8
-
-[client]
-default-character-set=utf8
-
-[mysql]
-default-character-set=utf8
-
-
+character-set-server=utf8 
+collation-server=utf8_general_ci 
+ 
+init_connect=SET collation_connection=utf8_general_ci 
+init_connect=SET NAMES utf8 
+ 
+[client] 
+default-character-set=utf8 
+ 
+[mysql]  
+default-character-set=utf8 
+ 
+ 
 * MySQL이 동작중이면 MySQL을 재시동해야 설정이 적용된다.
 * 기존에 생성된 DB/TABLE 의 설정이 변경되지는 않는다. 예를들어 default인코딩이 latin1일때 생성된 DB/TABLE 은 여전히 latin1 인코딩을 따른다.
 
