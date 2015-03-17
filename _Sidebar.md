@@ -16,6 +16,7 @@
 - [2015.03.16 기능 목록 추출](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015.03.16-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98---%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D-%EC%B6%94%EC%B6%9C)
 - [2015.03.16 UI 설계](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-16%EC%9D%BC-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-UI-%EC%84%A4%EA%B3%84)
 - [용어 사전](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
+- [DB 테이블](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/Database-Table)
 
 ### 스터디
 - [스터디 회의](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015.03.09-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%9A%8C%EC%9D%98)
