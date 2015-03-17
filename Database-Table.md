@@ -1,3 +1,6 @@
+![](https://docs.google.com/uc?id=0By-LAjdAhzNveTNQRFlKdkx6Ync)
+
+
 ```sql
 Create Table COMMENT (
   commentId int unsigned PRIMARY KEY AUTO_INCREMENT,
@@ -37,5 +40,3 @@ Create Table GROUP_USER(
  groupId char(5) FOREIGN KEY
 );
 ```
-
-![](https://docs.google.com/uc?id=0By-LAjdAhzNveTNQRFlKdkx6Ync)
