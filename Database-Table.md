@@ -1,12 +1,9 @@
 #### ERD
 http://ondras.zarovi.cz/sql/demo/?keyword=guinness
+![](https://docs.google.com/uc?id=0By-LAjdAhzNvVl9PbEt6SzluMGc)
 
 #### 회의 중
 ![](https://docs.google.com/uc?id=0By-LAjdAhzNvRDVOdF9EMHNONGc)
-
-
-
-![](https://docs.google.com/uc?id=0By-LAjdAhzNveTNQRFlKdkx6Ync)
 
 
 ```sql
