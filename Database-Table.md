@@ -23,6 +23,7 @@ Create Table NOTE(
  noteId int unsigned PRIMARY KEY AUTO_INCREMENT,
  noteText text Not Null,
  createDate DATETIME Not Null,
+ targetDate DATETIME Not Null,
  userId varchar(50),
  groupId int unsigned,
  Foreign Key(userId) REFERENCES USER(userId),
