@@ -1,3 +1,4 @@
+```sql
 Create Table COMMENT (
   commentId int unsigned PRIMARY KEY AUTO_INCREMENT,
   comentText varchar(255) Not Null,
@@ -35,3 +36,4 @@ Create Table GROUP_USER(
  userId varchar(50) FOREIGN KEY,
  groupId char(5) FOREIGN KEY
 );
+```
