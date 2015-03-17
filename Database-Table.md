@@ -12,16 +12,21 @@ Create Table COMMENT (
   comentText varchar(255) Not Null,
   comentType char(1) Not Null,
   makeDate DATETIME Not Null,
-  userId varchar(50) Foreign Key(),
-  noteId int unsigned Foreign Key()
+  userId varchar(50),
+  noteId int unsigned,
+  Foreign Key(userId) REFERENCES USER(userId),
+  Foreign Key(noteId) REFERENCES NOTE(noteId),
+  
 );
 
 Create Table NOTE(
  noteId int unsigned PRIMARY KEY AUTO_INCREMENT,
  noteText text Not Null,
  createDate DATETIME Not Null,
- userId varchar(50) Foreign Key(),
- groupId int unsigned Foreign Key()
+ userId varchar(50),
+ groupId int unsigned,
+ Foreign Key(userId) REFERENCES USER(userId),
+ Foreign Key(groupId) REFERENCES GROUP(groupId),
 );
 
 Create Table USER(
@@ -35,13 +40,17 @@ Create Table USER(
 Create Table GROUP(
  groupId char(5) PRIMARY KEY,
  groupName varchar(50) Not Null,
- groupCatptainUserId varchar(50) FOREIGN KEY,
+ groupCatptainUserId varchar(50),
  createDate DATETIME,
- isPublic boolean default false
+ isPublic boolean default false,
+ Foreign Key(groupCatptainUserId) REFERENCES USER(userId)
 );
 
 Create Table GROUP_USER(
  userId varchar(50) FOREIGN KEY,
- groupId char(5) FOREIGN KEY
+ groupId char(5) FOREIGN KEY,
+ Foreign Key(userId) REFERENCES USER(userId),
+ Foreign Key(groupId) REFERENCES GROUP(groupId),
+ Primary Key(userId, groupId)
 );
 ```
