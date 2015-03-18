@@ -11,7 +11,7 @@ Create Table COMMENT (
   commentId int unsigned PRIMARY KEY AUTO_INCREMENT,
   comentText varchar(255) Not Null,
   comentType char(1) Not Null,
-  makeDate DATETIME Not Null,
+  createDate DATETIME DEFAULT CURRENT_TIMESTAMP,
   userId varchar(50),
   noteId int unsigned,
   Foreign Key(userId) REFERENCES USER(userId),
