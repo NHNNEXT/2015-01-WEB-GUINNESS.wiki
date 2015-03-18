@@ -42,7 +42,7 @@ Create Table GROUP(
  groupId char(5) PRIMARY KEY,
  groupName varchar(50) Not Null,
  groupCaptainUserId varchar(50),
- createDate DATETIME,
+ createDate DATETIME Not Null,
  isPublic boolean default false,
  Foreign Key(groupCaptainUserId) REFERENCES USER(userId)
 );
