@@ -41,10 +41,10 @@ Create Table USER(
 Create Table GROUP(
  groupId char(5) PRIMARY KEY,
  groupName varchar(50) Not Null,
- groupCatptainUserId varchar(50),
+ groupCaptainUserId varchar(50),
  createDate DATETIME,
  isPublic boolean default false,
- Foreign Key(groupCatptainUserId) REFERENCES USER(userId)
+ Foreign Key(groupCaptainUserId) REFERENCES USER(userId)
 );
 
 Create Table GROUP_USER(
