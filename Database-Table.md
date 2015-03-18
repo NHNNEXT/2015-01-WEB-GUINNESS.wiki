@@ -61,4 +61,4 @@ file로 실행하는 방법.(.sql로 저장할 것)
 
 > source file_name
 or
-> \. file_name
+> \\. file_name
