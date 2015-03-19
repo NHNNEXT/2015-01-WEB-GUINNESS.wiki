@@ -22,7 +22,7 @@
 - [2015.03.16 UI 설계](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-16%EC%9D%BC-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-UI-%EC%84%A4%EA%B3%84)
 - [용어 사전](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
 - [DB 테이블](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/Database-Table)  
-- [Milestone/StoryPoint 정의](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D)
+- [Milestone/StoryPoint 정의](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/Milestone-%EB%B0%8F-Story-Point-%EC%A0%95%EC%9D%98)
 
 ### 스터디
 - [스터디 회의](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015.03.09-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%9A%8C%EC%9D%98)
