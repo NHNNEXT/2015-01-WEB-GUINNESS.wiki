@@ -1,5 +1,8 @@
 ### ☝︎ [질의 응답 목록](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/%EC%A7%88%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80.)
 
+### 프로젝트 데모 리뷰
+- [milestone 2](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/milestone2-demo-review)
+
 ### 회의록
 - [2015.03.06](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-6%EC%9D%BC-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-%EC%9A%94%EC%95%BD.)
 - [2015.03.09](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-9%EC%9D%BC-%EC%95%84%EC%B9%A8-%ED%9A%8C%EC%9D%98)
