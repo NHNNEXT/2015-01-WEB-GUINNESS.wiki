@@ -1,6 +1,6 @@
 Welcome to the 2015-01-WEB-GUINNESS wiki!
 
-| **Recover** | **Nickname** | **direct number** |
+| **Recover** | **Nickname** | **Gender(age)** |
 | :---:| ---: | :---: |
 | 3-9 | giyatto | 남(31) |
 | 4-10 | alpha | 남(29) |
