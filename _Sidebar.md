@@ -6,6 +6,7 @@
 
 ### 코드 리뷰
  - [4월 17일 코드 리뷰] (https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/4%EC%9B%94-17%EC%9D%BC-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
+ - [5월 18일 코드 리뷰] (https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/5%EC%9B%94-18%EC%9D%BC-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 
 ### 회의록
 - [2015.03.06](https://github.com/NHNNEXT/2015-01-WEB-GUINNESS/wiki/2015%EB%85%84-3%EC%9B%94-6%EC%9D%BC-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-%EC%9A%94%EC%95%BD.)
