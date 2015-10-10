@@ -14,7 +14,7 @@ Note | /notes/ | POST | 201 | 노트 생성
  | /notes/{noteId} | PUT |  | 노트 수정
  | /notes/{noteId} | DELETE | | 노트 삭제
 PComment | /pComments | POST | 201 | 부분코멘트 생성
-| /pComments || GET | 200 | 부분코멘트 조회
-| /pComments/{pCommentId} || PUT | 201 | 부분코멘트 수정
-| /pComments/{pCommentId} || DELETE | 204 | 부분코멘트 삭제
+|| /pComments | GET | 200 | 부분코멘트 조회
+|| /pComments/{pCommentId} | PUT | 201 | 부분코멘트 수정
+|| /pComments/{pCommentId} | DELETE | 204 | 부분코멘트 삭제
 || /pComments/readCountByP | GET | 200 | 문단별 부분코멘트 카운트 반환
