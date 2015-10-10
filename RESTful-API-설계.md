@@ -15,7 +15,7 @@ Group | /groups | GET | 200 | 가입된 그룹 조회
  | /groups/members/accept | POST | 200 | 그룹 가입요청 승인
  | /groups/members/invite | POST | 200 | 그룹에 초대
 PComment | /pComments | POST | 201 | 부분코멘트 생성
-||| GET | 200 | 부분코멘트 리스트 반환 성공
+||| GET | 200 | 부분코멘트 조회
+||| PUT | 201 | 부분코멘트 수정
+||| DELETE | 204 | 부분코멘트 삭제
 || /pComments/readCountByP | GET | 200 | 문단별 부분코멘트 카운트 반환
-||| PUT | 201 | 부분코멘트 수정 성공
-||| DELETE | 204 | 부분코멘트 삭제 성공
