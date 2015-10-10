@@ -15,9 +15,9 @@ Group | /groups | GET | 200 | 가입된 그룹 조회
  | /groups/members/accept | POST | 200 | 그룹 가입요청 승인
  | /groups/members/invite | POST | 200 | 그룹에 초대
 Note | /notes/ | POST | 201 | 노트 생성
-Note | /notes/{noteId} | GET | 200 | 노트 조회
-Note | /notes/{noteId} | PUT |  | 노트 수정
-Note | /notes/{noteId} | DELETE | | 노트 삭제
+ | /notes/{noteId} | GET | 200 | 노트 조회
+ | /notes/{noteId} | PUT |  | 노트 수정
+ | /notes/{noteId} | DELETE | | 노트 삭제
 PComment | /pComments | POST | 201 | 부분코멘트 생성
 ||| GET | 200 | 부분코멘트 조회
 ||| PUT | 201 | 부분코멘트 수정
