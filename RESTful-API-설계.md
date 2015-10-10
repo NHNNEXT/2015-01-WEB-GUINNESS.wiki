@@ -2,8 +2,6 @@ Class명 | URL | Method | Code | 목적
 ----|----|----|----|----
 User | /user | POST | 201 | 회원가입
 User | /user/update | POST | | 회원정보수정
-|||| 409 | 중복 에러 코드
-|||| 412 | 유효성 에러 코드
 Group | /groups | GET | 200 | 가입된 그룹 조회
 Group | /groups | POST | 201 | 새 그룹 생성
 Group | /groups/{groupId} | DELETE | 200 | 그룹 삭제
